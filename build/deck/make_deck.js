@@ -554,7 +554,7 @@ const chartFrame = () => ({
 
   statCard(s, 8.2, 1.55, 2.15, 0.95, Math.round(t.acres).toLocaleString(), "DEVELOPABLE ACRES");
   statCard(s, 10.55, 1.55, 2.15, 0.95, t.drive + " min", "BEST DRIVE TIME");
-  statCard(s, 8.2, 2.68, 2.15, 0.95, m$(t.ask), "INDICATIVE ASK");
+  statCard(s, 8.2, 2.68, 2.15, 0.95, m$(t.ask), "ASSUMED ASK");
   statCard(s, 10.55, 2.68, 2.15, 0.95, m$(t.premium),
     t.premium < 0 ? "SITE COST CREDIT" : "SITE COST PREMIUM");
   statCard(s, 8.2, 3.81, 2.15, 0.95, pc(t.irr), "PROJECT IRR");
