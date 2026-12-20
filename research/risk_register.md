@@ -606,7 +606,7 @@ controllable opex line.
 ## 5. The single risk that kills each target
 
 The composite ranking is not reproducible from this seat (no execution
-environment); CLAUDE.md confirms TP-01 and TP-06 as the top two in a dead heat.
+environment); CLAUDE.md confirms TP-01 and TP-06 as the top two (67.8 vs 65.3 in build/deck/data.json, 2026-08-20).
 All fifteen are listed rather than a guessed top ten.
 
 | Target | The one risk that kills it |

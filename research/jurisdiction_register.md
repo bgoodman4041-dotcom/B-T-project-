@@ -1120,8 +1120,8 @@ The principal decides. `data/sites_targets.csv` and the config were not touched.
    build.** ADWR's 2019 Pinal model found 8.1 MAF of unmet 100-year demand, with
    the result that new groundwater-reliant subdivisions cannot be approved in the
    Pinal AMA. [49] TP-06 is a groundwater site with for-sale homesites. Establish
-   the AMA of record. Pinal is the co-lead at 65.3 against EPCAL's 65.9; this is
-   the kind of finding that resolves a dead heat.
+   the AMA of record. Pinal is the co-lead at 65.3 against EPCAL's 67.8; this is
+   the kind of finding that could close a 2.5-point gap.
 3. **TP-05 Litchfield is a 54-month site, not a 33-month site**, and the
    Connecticut Supreme Court has already held that towns may ban racing on a given
    day of the week. [39] `season_days = 200` for TP-05 assumes operating days that

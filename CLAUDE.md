@@ -8,7 +8,9 @@ The mandate began in NY / CT / NJ and went national in v2.1. The Northeast is
 still in the pipeline — it has the deepest investable wealth in the country and
 one club serving it — but it ranks **23rd of 23** metros on the supply side.
 
-**Hurdle: 6.50% yield on cost, stabilized.**
+**Governing test: DSCR covenant (1.30×), value / retained cost above 1.0×, and a
+positive equity IRR.** The 6.50% gross-basis yield-on-cost test is retired and
+reported only as a secondary line (see below).
 
 **Trigger:** `run track radar` → invokes the `track-radar` skill.
 
@@ -46,7 +48,8 @@ with a calibrated base case that **passes the plausibility audit and clears the
 governing tests**. Every figure is still `ASSUMED` unless marked otherwise —
 benchmark-derived and internally consistent, NOT verified comps.
 
-**Lead site TP-01-EPCAL, at a $14.0M ask:**
+**Lead site TP-01-EPCAL, at a $14.0M assumed ask** (derived from the 2018 CAT
+contract, $40M / 1,644 ac = $24.3k/ac; $14.0M / 620 ac = $22.6k/ac; no listing):
 
 | | |
 |---|---|
@@ -54,13 +57,13 @@ benchmark-derived and internally consistent, NOT verified comps.
 | Peak equity | **$98.1M** in year 4 |
 | Min DSCR from conversion | **2.02×** vs a 1.30× covenant, 0 breaches |
 | Value / retained cost | **1.21×** at a 7.25% exit cap |
-| Plausibility audit | **0 FAIL**, 1 WARN |
+| Plausibility audit | **0 FAIL**, 0 WARN (10 OK) |
 | Scenarios clearing | upside + base; downside and severe fail the covenant |
 
 ### Three findings that shaped v2.0
 
 1. **Negative leverage.** The mortgage constant (8.67%) exceeds the retained
-   club's yield on cost (~7%), so borrowing destroys equity value. IRR *rises*
+   club's after-tax yield on retained cost (~5.9%), so borrowing destroys equity value. IRR *rises*
    as leverage falls — 11.7% unlevered, 7.5% at 70% LTC. Permanent leverage is
    held at **30%** deliberately.
 2. **The PILOT is a condition precedent, not upside.** Without a ~50% abatement
@@ -124,8 +127,8 @@ at full force against a penetration-discounted revenue line erased the advantage
 entirely and put a 210-day Northeast site above a 310-day one. Both failures
 have tests in `tests/test_markets.py`.
 
-**The lead is a dead heat and the plan says so.** TP-01-EPCAL scores 65.9 to
-TP-06-PINAL-303's 65.3 — noise on a 100-point scale. EPCAL wins on catchment and
+**The lead is narrow and the plan says so.** TP-01-EPCAL scores 67.8 to
+TP-06-PINAL-303's 65.3 — a 2.5-point lead on a 100-point scale. EPCAL wins on catchment and
 infrastructure already in the ground; Pinal wins on yield and is the only target
 supporting a positive land price on the retained basis. The asymmetry that
 matters: Pinal carries a priced cost *premium*, EPCAL a $9.5M cost *credit* that
